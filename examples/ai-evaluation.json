@@ -1,0 +1,45 @@
+[
+  {
+    "jobId": "JOB-001",
+    "taskFit": 24,
+    "skillFit": 23,
+    "strategicInterest": 9,
+    "requirementsFit": "satisfied",
+    "matchReasons": [
+      "広告運用と効果測定の経験が活かせる"
+    ],
+    "concerns": [],
+    "questionsForJobSite": [],
+    "employmentConditions": "週5日・9時〜18時・土日祝休み・残業月10時間程度"
+  },
+  {
+    "jobId": "JOB-002",
+    "taskFit": 22,
+    "skillFit": 20,
+    "strategicInterest": 8,
+    "requirementsFit": "satisfied",
+    "matchReasons": [
+      "CRM運用と顧客分析の経験を活かせる"
+    ],
+    "concerns": [],
+    "questionsForJobSite": [
+      "施策設計と運用の役割分担はどうなっているか"
+    ],
+    "employmentConditions": "週5日・9時30分〜18時30分・年間休日120日"
+  },
+  {
+    "jobId": "JOB-003",
+    "taskFit": 3,
+    "skillFit": 2,
+    "strategicInterest": 1,
+    "requirementsFit": "insufficient",
+    "matchReasons": [
+      "マーケティングデータの利用経験はある"
+    ],
+    "concerns": [
+      "必須のデータ基盤構築経験がない"
+    ],
+    "questionsForJobSite": [],
+    "employmentConditions": ""
+  }
+]

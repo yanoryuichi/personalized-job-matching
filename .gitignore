@@ -1,0 +1,10 @@
+# Private source data and exports
+.env
+.env.*
+!.env.example
+profile.md
+private/
+exports/
+credentials/
+node_modules/
+.DS_Store
